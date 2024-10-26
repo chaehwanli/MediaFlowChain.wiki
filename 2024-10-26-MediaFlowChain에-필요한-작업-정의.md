@@ -10,7 +10,7 @@ MediaFlowChain은 1인 영화 제작 과정에서 필요한 여러 기능을 제
 - **[스토리 구조화](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0%ED%99%94-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API)**: 각 장면의 내용을 구조화하여 이야기 흐름을 명확히 함
 
 ### 2. 프로덕션 (Production)
-- **비디오 생성**: 각 장면별로 영상을 생성하는 기능
+- **[비디오 생성](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%EB%B9%84%EB%94%94%EC%98%A4-%EC%83%9D%EC%84%B1-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API-%EC%84%A4%EA%B3%84)**: 각 장면별로 영상을 생성하는 기능
 - **음악 생성**: 특정 장면에 맞는 배경음악과 효과음을 생성
 
 ### 3. 포스트프로덕션 (Post-Production)
