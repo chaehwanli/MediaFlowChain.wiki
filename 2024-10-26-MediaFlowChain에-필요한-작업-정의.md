@@ -7,7 +7,7 @@ MediaFlowChain은 1인 영화 제작 과정에서 필요한 여러 기능을 제
 
 ### 1. 프리프로덕션 (Pre-Production)
 - **[텍스트 생성](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%83%9D%EC%84%B1-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API-%EC%84%A4%EA%B3%84)**: LLM을 활용하여 시놉시스와 시나리오 작성
-- **스토리 구조화**: 각 장면의 내용을 구조화하여 이야기 흐름을 명확히 함
+- **[스토리 구조화](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0%ED%99%94-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API)**: 각 장면의 내용을 구조화하여 이야기 흐름을 명확히 함
 
 ### 2. 프로덕션 (Production)
 - **비디오 생성**: 각 장면별로 영상을 생성하는 기능
