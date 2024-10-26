@@ -15,7 +15,7 @@ MediaFlowChain은 1인 영화 제작 과정에서 필요한 여러 기능을 제
 
 ### 3. 포스트프로덕션 (Post-Production)
 - **[영상 편집 기능](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%EC%98%81%EC%83%81-%ED%8E%B8%EC%A7%91-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API-%EC%84%A4%EA%B3%84)**: 생성된 텍스트와 시각적 요소를 결합하여 최종 영상 파일 생성
-- **자막 생성**: 대사에 따라 자막을 자동으로 생성하는 기능
+- **[자막 생성](https://github.com/chaehwanli/MediaFlowChain/wiki/2024-10-26-%EC%9E%90%EB%A7%89-%EC%83%9D%EC%84%B1-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98-%EB%B0%8F-API-%EC%84%A4%EA%B3%84)**: 대사에 따라 자막을 자동으로 생성하는 기능
 
 ## 향후 계획
 이 작업 목록을 바탕으로 API 설계 및 각 기능의 세부 구현 사항을 논의하고, 필요한 엔드포인트를 정의할 예정입니다.
