@@ -18,8 +18,10 @@ Django 프로젝트에서는 일반적으로 다음과 같은 구조를 사용�
 |
 |-- /services                 # 비즈니스 로직 분리
 |   |-- text_generation.py    # 텍스트 생성 서비스
+|   |-- subtitle_generation.py   # 자막 생성 서비스
 |   |-- video_generation.py   # 비디오 생성 서비스
 |   |-- music_generation.py   # 음악 생성 서비스
+|   |-- editing.py            # 편집 서비스
 |
 |-- /tests                    # 모든 기능의 테스트
 |   |-- test_text_api.py      # 텍스트 API 테스트
