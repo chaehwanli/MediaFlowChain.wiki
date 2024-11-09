@@ -94,30 +94,3 @@ class Music(models.Model):
 python manage.py makemigrations
 python manage.py migrate
 ```
-
-### 예시 위키 페이지 형식
-
-```markdown
-# MediaFlowChain 데이터 모델 정의
-
-## Movie 모델
-- 영화의 제목, 설명, 출시일 등 기본 정보를 저장합니다.
-
-## Scene 모델
-- 각 장면의 설명 및 등장 캐릭터를 저장합니다.
-  
-## Character 모델
-- 캐릭터의 이름, 성격, 배경 정보를 포함합니다.
-
-## Script 모델
-- 장면에 등장하는 대사 내용을 저장하며, `Scene` 및 `Character`와 연결됩니다.
-
-## Music 모델
-- 배경음악 또는 효과음을 저장하며, `Scene`과 연결됩니다.
-
-## 모델 간 관계도
-- `Movie` - `Scene`: 일대다 관계
-- `Scene` - `Character`: 다대다 관계
-- `Scene` - `Script`: 일대다 관계
-- `Scene` - `Music`: 일대다 관계
-```
