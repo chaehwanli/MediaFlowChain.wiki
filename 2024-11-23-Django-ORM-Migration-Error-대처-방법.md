@@ -1,5 +1,10 @@
 `No changes detected` 메시지는 Django에서 `makemigrations` 명령어를 실행했을 때, 데이터베이스 마이그레이션을 생성할 변경 사항이 없을 때 나타나는 정상적인 결과입니다. 이 메시지가 출력되는 이유는 다음과 같은 상황일 수 있습니다:
 
+```cmd
+python .\Scripts\mediaflow\manage.py makemigrations
+No changes detected
+```
+
 ---
 
 ### **원인**
