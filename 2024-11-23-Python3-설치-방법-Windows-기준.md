@@ -76,13 +76,11 @@ Python 3를 Windows에 설치하기 위한 단계는 다음과 같습니다. 아
 
 - **pip 업데이트 중 에러 발생**
   ```cmd
-  > python.exe -m pip install --upgrade pip
-  ...
+  python.exe -m pip install --upgrade pip
   ERROR: Could not install packages due to an OSError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Python39\\Lib\\site-packages\\pip\\__init__.py'
-Consider using the `--user` option or check the permissions.
-  ...
+  Consider using the `--user` option or check the permissions.
 
-  > python.exe -m pip install --upgrade --user pip
+  python.exe -m pip install --upgrade --user pip
   Installing collected packages: pip
   Attempting uninstall: pip
     Found existing installation: pip 23.2.1
