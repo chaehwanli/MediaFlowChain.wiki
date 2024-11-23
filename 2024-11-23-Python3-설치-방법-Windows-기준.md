@@ -91,5 +91,5 @@ Python 3를 Windows에 설치하기 위한 단계는 다음과 같습니다. 아
 ---
 
 ### 참고 자료
-- [[Python 공식 다운로드 페이지](https://www.python.org/downloads/)](https://www.python.org/downloads/)
-- [[Python 환경 변수 설정 가이드](https://docs.python.org/3/using/windows.html)](https://docs.python.org/3/using/windows.html)
+- [Python 공식 다운로드 페이지](https://www.python.org/downloads/)
+- [Python 환경 변수 설정 가이드](https://docs.python.org/3/using/windows.html)
