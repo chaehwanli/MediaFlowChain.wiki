@@ -96,3 +96,5 @@ class Music(models.Model):
 python manage.py makemigrations
 python manage.py migrate
 ```
+
+[Django ORM - Migration Error 대처 방법](2024-11-23-Django-ORM-Migration-Error-대처-방법)
