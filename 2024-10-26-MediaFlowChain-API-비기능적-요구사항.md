@@ -30,5 +30,7 @@ MediaFlowChain 프로젝트의 API 품질을 보장하기 위해 각 API의 비�
 
 위 요구사항은 MediaFlowChain API의 안정성과 품질을 높이고, 사용자에게 신뢰성을 제공하기 위한 필수 요소들로 구성됩니다. 필요 시 각 항목을 더욱 구체화하거나 우선순위를 부여하여 개발 기준으로 삼을 수 있습니다.
 
+---
+
 참고 아키텍쳐
 [Shared-Nothing Architecture](2024-11-23-Shared-Nothing-Architecture)
