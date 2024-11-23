@@ -138,5 +138,5 @@ admin.site.register(Book)
 ---
 
 ### 참고 자료
-- [[Django 공식 문서: 모델](https://docs.djangoproject.com/en/stable/topics/db/models/)](https://docs.djangoproject.com/en/stable/topics/db/models/)
-- [[Django 공식 문서: 쿼리셋 API](https://docs.djangoproject.com/en/stable/ref/models/querysets/)](https://docs.djangoproject.com/en/stable/ref/models/querysets/)
+- [Django 공식 문서: 모델](https://docs.djangoproject.com/en/stable/topics/db/models/)
+- [Django 공식 문서: 쿼리셋 API](https://docs.djangoproject.com/en/stable/ref/models/querysets/)
