@@ -33,4 +33,8 @@ MediaFlowChain 프로젝트의 API 품질을 보장하기 위해 각 API의 비�
 ---
 
 참고할 만한 Architecure: 
-1. Scalablity : [Shared-Nothing Architecture](2024-11-23-Shared-Nothing-Architecture)
+1. [Shared-Nothing Architecture](2024-11-23-Shared-Nothing-Architecture)
+- Scalability
+- Parallelism
+- Fault Isolation
+- Partitioning (데이터 분산)
