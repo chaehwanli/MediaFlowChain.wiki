@@ -17,7 +17,7 @@ VS Code는 가볍고 강력한 코드 편집기로, Django 개발과 디버깅�
 #### (1) **Python 인터프리터 선택**
 1. `Ctrl+Shift+P`를 눌러 **Command Palette**를 열기.
 2. **Python: Select Interpreter** 입력.
-3. 가상 환경(예: `myenv`)을 선택.
+3. 가상 환경(예: `myenv`)의 `Scripts\python.exe` 선택.
 
 #### (2) **프로젝트 디렉터리 열기**
 1. Django 프로젝트의 루트 폴더를 VS Code에서 열기.
