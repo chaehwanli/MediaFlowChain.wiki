@@ -87,7 +87,7 @@ VS Code에서 Django 프로젝트 디렉터리를 여는 두 번째 단계(2번)
 ##### **추가 팁**
 - **다양한 디렉터리 구조 구성 예제**  
   큰 프로젝트의 경우 아래와 같은 구조를 사용할 수도 있습니다:
-  ```
+  ``` bash
   myproject/
   ├── manage.py
   ├── requirements.txt  # 패키지 관리 파일
@@ -105,6 +105,22 @@ VS Code에서 Django 프로젝트 디렉터리를 여는 두 번째 단계(2번)
   │   └── ...
   ```
 
+in my case
+  ``` bash
+  env_mediaflow
+  ├── Include            #Directory
+  ├── Lib                #Directory
+  ├── Scrupt
+  │   ├── activate
+  │   ├── python
+  │   └── ...
+  202412_prj/
+  ├── manage.py
+  ├── mediaflow/
+  │   ├── settings.py
+  │   ├── urls.py
+  │   └── ...
+  ```
 이 구조를 통해 앱별 파일과 공용 리소스를 체계적으로 관리할 수 있습니다.
 VS Code에서 파일 탐색기를 열고 각 파일의 역할을 이해하면서 프로젝트를 수정할 수 있습니다. 
 
